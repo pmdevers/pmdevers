@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Hey, I’m Patrick — Cloud Native Architect & DevOps Engineer
 
-<!--
-**pmdevers/pmdevers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build **Kubernetes‑native**, **event‑driven**, and **high‑throughput** systems with a strong focus on **GitOps**, **DDD**, and **infrastructure‑as‑code**.  
+My work centers on designing **scalable**, **resilient**, and **future‑proof** platforms that support real‑time, high‑throughput workloads on Kubernetes.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ What I Do
+- Architect Cloud Native platforms on Kubernetes  
+- Design event‑driven, distributed systems  
+- Build GitOps‑driven, declarative infrastructure  
+- Improve developer experience & platform engineering workflows  
+- Lead technical strategy for enterprise digital transformation  
